@@ -1,0 +1,10 @@
+name: ara3800
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Heading Compass — accessibility evaluator for screen reading with a local checklist and exportable report (ARA 3800, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3800:
+    main: src/main.cr
