@@ -1,0 +1,33 @@
+{
+ "n": 3800,
+ "name": "Heading Compass",
+ "function": "accessibility evaluator for screen reading with a local checklist and exportable report",
+ "palette": "#38bdf8",
+ "layout": "rail",
+ "port": 38000,
+ "defaults": [
+  20.0,
+  14.0,
+  3.0,
+  15.0
+ ],
+ "result": [
+  70.0,
+  6.0,
+  90.0,
+  50.0
+ ],
+ "inputs": [
+  "Checklist items checked",
+  "Items passing",
+  "Critical barriers found",
+  "Minutes to fix one item"
+ ],
+ "outputs": [
+  "Pass rate (%)",
+  "Items to fix",
+  "Estimated fix time (min)",
+  "Critical share of failures (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"60\" r=\"46\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"8\"/><path d=\"M60 22 L72 60 L60 98 L48 60Z\" fill=\"#38bdf8\"/><path d=\"M22 60 H98\" stroke=\"#38bdf8\" stroke-width=\"4\" opacity=\".6\"/></svg>"
+}
